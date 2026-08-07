@@ -1,0 +1,10 @@
+#esto es un comentario
+#como restringir carpetas de git
+/fotos
+
+#como restringir archivos de git
+.env
+
+#como restringir extensiones de archivos de git
+*.log
+*.temp
